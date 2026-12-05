@@ -143,4 +143,36 @@ document.addEventListener('DOMContentLoaded', () => {
       cine.style.minHeight = altura;
     }
   }
+
+  // Abas de portfolio
+  const tabBtns = document.querySelectorAll('.tab-btn');
+  tabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabBtns.forEach(b => b.classList.remove('ativo'));
+      btn.classList.add('ativo');
+
+      const tabId = btn.dataset.tab;
+      document.querySelectorAll('.galeria-container').forEach(c => c.classList.remove('aberto'));
+      document.getElementById(`galeria-${tabId}`).classList.add('aberto');
+    });
+  });
+
+  // Abas de cuidados
+  const cuidadoTabBtns = document.querySelectorAll('.cuidado-tab-btn');
+  cuidadoTabBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      cuidadoTabBtns.forEach(b => b.classList.remove('ativo'));
+      btn.classList.add('ativo');
+
+      const tabId = btn.dataset.tab;
+      document.querySelectorAll('.cuidados-aba').forEach(c => c.classList.remove('aberta'));
+      document.getElementById(`cuidados-${tabId}`).classList.add('aberta');
+    });
+  });
+
+  // Animação suave ao abrir menu
+  const menu = document.querySelector('.menu');
+  if (menu) {
+    menu.style.transition = 'opacity 0.3s';
+  }
 });

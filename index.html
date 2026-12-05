@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dois Lados da Agulha</title>
+  <title>Dois Lados da Agulha - Arte e cuidado em cada detalhe</title>
   <meta name="description" content="Estúdio de tatuagem e piercing com Pablo Lauviah e Erik Scott. Arte e cuidado em cada detalhe em São Paulo.">
   <meta property="og:title" content="Dois Lados da Agulha">
   <meta property="og:description" content="Estúdio de tatuagem e piercing com Pablo Lauviah e Erik Scott. Arte e cuidado em cada detalhe em São Paulo.">
-  <meta property="og:image" content="assets/frames/desktop/f_0001.webp">
+  <meta property="og:image" content="./assets/frames/desktop/f_0001.webp">
   <meta name="theme-color" content="#121212">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,12 +19,15 @@
 
 <header class="topo">
   <a href="#inicio" class="marca" aria-label="Dois Lados da Agulha">
+    <img src="./assets/img/logo-principal.webp" alt="Dois Lados da Agulha" class="logo-principal" loading="eager">
     <span class="marca-texto">Dois Lados da Agulha</span>
   </a>
   <nav class="menu" aria-label="Seções">
+    <a href="#inicio">Início</a>
     <a href="#sobre">Sobre</a>
     <a href="#servicos">Serviços</a>
     <a href="#portfolio">Portfólio</a>
+    <a href="#cuidados">Cuidados</a>
     <a href="#contato" class="menu-cta">Agendar</a>
   </nav>
 </header>
@@ -36,29 +39,32 @@
     <div class="cine-palco">
       <!-- Video de fundo - substitua 'video.mp4' pelo caminho do seu vídeo gerado pelo Flow -->
       <div class="cine-video-container">
-        <video id="cine-video" playsinline muted autoplay loop poster="assets/frames/desktop/f_0001.webp">
-          <source src="assets/video/abertura.mp4" type="video/mp4">
+        <video id="cine-video" playsinline muted autoplay loop poster="./assets/frames/desktop/f_0001.webp">
+          <source src="./assets/video/abertura.mp4" type="video/mp4">
         </video>
         <!-- Gradiente CSS como fallback -->
         <div class="cine-gradient"></div>
       </div>
       <div class="cine-vinheta"></div>
 
-      <div class="momento" data-de="0" data-ate="0.28">
+      <div class="momento" data-de="0" data-ate="0.20">
         <div class="painel painel--vidro">
-          <h1 class="titulo-abertura">Duas artes, uma paixão.</h1>
-          <p class="apoio">Tatuagem e piercing em um ambiente escuro, elegante e acolhedor em São Paulo.</p>
+          <h1 class="titulo-abertura">Dois Lados da Agulha</h1>
+          <p class="apoio">Duas artes, uma paixão.</p>
+          <p class="apoio">Arte e cuidado em cada detalhe.</p>
+          <a href="#contato" class="botao">Agende seu horário</a>
+          <p class="destaque" style="margin-top: 16px; font-size: 0.9rem; opacity: 0.8;">Clique para conhecer nosso trabalho</p>
         </div>
       </div>
-      <div class="momento momento--direita" data-de="0.36" data-ate="0.64">
+      <div class="momento momento--direita" data-de="0.28" data-ate="0.56">
         <div class="painel painel--vidro">
-          <p class="destaque">Sua pele, sua história, feita com cuidado por profissionais especializados.</p>
+          <p class="destaque">Tatuagem e piercing em um ambiente seguro e acolhedor em São Paulo.</p>
         </div>
       </div>
-      <div class="momento momento--centro" data-de="0.72" data-ate="1">
+      <div class="momento momento--centro" data-de="0.64" data-ate="1">
         <div class="painel painel--vidro">
-          <p class="destaque">Arte permanente, confiança duradoura. Agende seu horário hoje.</p>
-          <a href="#contato" class="botao">Agendar seu horário</a>
+          <p class="destaque">Aqui você está em boas mãos. Confiança, profissionalismo e acolhimento.</p>
+          <a href="#sobre" class="botao botao--outline">Conheça nossos profissionais</a>
         </div>
       </div>
 
@@ -66,132 +72,307 @@
     </div>
   </section>
 
-  <!-- SOBRE: imagem fundida à direita, texto em painel à esquerda -->
-  <section id="sobre" class="secao">
-    <img class="arte arte--direita" src="assets/img/sobre.webp" alt="" loading="lazy">
-    <div class="secao-grade">
+  <!-- SOBRE NOS: separado em duas colunas com logos individuais -->
+  <section id="sobre" class="secao secao--sobre">
+    <div class="secao-grade secao--sobre">
       <div class="painel revelar">
         <span class="rotulo">01</span>
         <h2>Quem Somos</h2>
-        <p>Somos um estúdio com dois profissionais especializados — <strong>Pablo Lauviah</strong>, tatuador, e <strong>Erik Scott</strong>, bodypiercing e modificador corporal. Cada um com sua própria identidade visual e estilo, mas unidos pela mesma paixão: transformar a pele em arte.</p>
-        <p>Não é sobre preço — é sobre confiança, cuidado e resultado duradouro. Aqui você recebe atendimento personalizado e próximo, com acompanhamento completo da cicatrização.</p>
-        <div class="assina">
-          <p class="assina-texto">Pablo & Erik</p>
+        <p class="apoio">Cada um com seu estilo, unidos pela mesma paixão: transformar ideias em arte permanente.</p>
+
+        <div class="equipe-grid">
+          <article class="equipe-item">
+            <img src="./assets/img/logo-piercing.webp" alt="Coração de Borboleta - Body Piercing" class="logo-equipe" loading="lazy">
+            <h3>Erik Scott Helio</h3>
+            <p class="cargo">Bodypiercing e Modificador Corporal</p>
+            <p>Com anos de experiência, dedico-me a oferecer procedimentos seguros, precisos e personalizados. Cada perfuração é feita com respeito ao seu corpo, usando apenas materiais de qualidade superior, garantindo beleza e uma cicatrização saudável.</p>
+            <a href="https://instagram.com/cora.caodeborboleta" class="instagram-link" target="_blank" rel="noopener">@cora.caodeborboleta</a>
+          </article>
+
+          <article class="equipe-item">
+            <img src="./assets/img/logo-tatuador.webp" alt="Chokito Tattoo - Tatuagens" class="logo-equipe" loading="lazy">
+            <h3>Pablo Lauviah Genaro de Barros</h3>
+            <p class="cargo">Tatuador</p>
+            <p>A tatuagem é uma forma de contar histórias através da arte. Trabalho com diversos estilos para transformar suas ideias em arte permanente na sua pele, com dedicação, criatividade e excelência técnica.</p>
+            <a href="https://instagram.com/chokitotattoo" class="instagram-link" target="_blank" rel="noopener">@chokitotattoo</a>
+          </article>
+        </div>
+
+        <div class="valores">
+          <h4>Nossos valores</h4>
+          <ul>
+            <li><strong>Segurança:</strong> Higiene e protocolos rigorosos em primeiro lugar</li>
+            <li><strong>Confiança:</strong> Atendimento humanizado e personalizado</li>
+            <li><strong>Cuidado:</strong> Acompanhamento completo do início à cicatrização</li>
+            <li><strong>Excelência:</strong> Materiais premium e técnicas aprimoradas</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SERVIÇOS: imagem de fundo dissolvida, cartões por cima -->
+  <!-- SERVIÇOS: com detalhamento por profissional -->
   <section id="servicos" class="secao secao--larga">
-    <img class="arte arte--fundo" src="assets/img/servicos.webp" alt="" loading="lazy">
     <div class="painel painel--cabecalho revelar">
       <span class="rotulo">02</span>
       <h2>O que fazemos</h2>
+      <p class="apoio">Tudo o que você precisa para expressar sua arte.</p>
     </div>
-    <div class="cartoes">
-      <article class="painel cartao revelar">
-        <h3>Tatuagens</h3>
-        <p class="destaque">Com Pablo Lauviah</p>
-        <p>Realismo, Blackwork, Fineline, Old School, New School, Whipshading</p>
+
+    <div class="servicos-grid">
+      <!-- Tatuagens -->
+      <article class="servico-card servico-card--destaque">
+        <div class="servico-cabecalho">
+          <img src="./assets/img/logo-tatuador.webp" alt="Chokito Tattoo" class="servico-logo" loading="lazy">
+          <h3>Tatuagens</h3>
+          <p class="destaque">Com Pablo Lauviah</p>
+        </div>
+        <div class="servico-itens">
+          <p><strong>Realismo:</strong> Retratos com máxima fidelidade</p>
+          <p><strong>Blackwork:</strong> Traços fortes e impacto visual</p>
+          <p><strong>Fineline:</strong> Delicado e preciso</p>
+          <p><strong>Old School:</strong> Clássico e marcante</p>
+          <p><strong>New School:</strong> Cores vibrantes e criativo</p>
+          <p><strong>Whipshading:</strong> Sombreamento natural e suave</p>
+        </div>
       </article>
-      <article class="painel cartao revelar">
-        <h3>Piercing</h3>
-        <p class="destaque">Com Erik Scott</p>
-        <p>Perfurações em todas as regiões, trocas de joias, modificações corporais</p>
-      </article>
-      <article class="painel cartao revelar">
-        <h3>Acompanhamento</h3>
-        <p class="destaque">Pós-procedimento</p>
-        <p>Guia completo de cuidados, acompanhamento da cicatrização e recomendações</p>
+
+      <!-- Piercing -->
+      <article class="servico-card servico-card--destaque">
+        <div class="servico-cabecalho">
+          <img src="./assets/img/logo-piercing.webp" alt="Coração de Borboleta" class="servico-logo" loading="lazy">
+          <h3>Piercing</h3>
+          <p class="destaque">Com Erik Scott</p>
+        </div>
+        <div class="servico-itens">
+          <p><strong>Perfurações:</strong> Em todas as regiões do corpo</p>
+          <p><strong>Troca de joias:</strong> Atualização e renovação</p>
+          <p><strong>Modificações:</strong> Corporais com materiais de grau médico</p>
+          <p><strong>Estilo:</strong> Estéril, rigoroso e seguro</p>
+        </div>
       </article>
     </div>
   </section>
 
-  <!-- PORTFÓLIO: galeria de trabalhos -->
+  <!-- PORTFÓLIO: separado por abas conceituais -->
   <section id="portfolio" class="secao secao--larga">
     <div class="painel painel--cabecalho revelar">
       <span class="rotulo">03</span>
       <h2>Portfólio</h2>
+      <p class="apoio">Nossos trabalhos mais recentes.</p>
     </div>
-    <div class="galeria">
-      <figure class="galeria-item">
-        <img src="assets/img/port1.webp" alt="Tatuagem realista de animal" loading="lazy">
-      </figure>
-      <figure class="galeria-item">
-        <img src="assets/img/port2.webp" alt="Piercing facial" loading="lazy">
-      </figure>
-      <figure class="galeria-item">
-        <img src="assets/img/port3.webp" alt="Tatuagem blackwork" loading="lazy">
-      </figure>
-      <figure class="galeria-item">
-        <img src="assets/img/port4.webp" alt="Piercing corporal" loading="lazy">
-      </figure>
-      <figure class="galeria-item">
-        <img src="assets/img/port5.webp" alt="Tatuagem fineline" loading="lazy">
-      </figure>
-      <figure class="galeria-item">
-        <img src="assets/img/port6.webp" alt="Detalhe de tatuagem" loading="lazy">
-      </figure>
+
+    <div class="portfolio-tabs">
+      <button class="tab-btn ativo" data-tab="tatuagens">Tatuagens</button>
+      <button class="tab-btn" data-tab="piercings">Piercings</button>
+    </div>
+
+    <div class="galeria-container">
+      <div id="galeria-tatuagens" class="galeria aberta">
+        <figure class="galeria-item">
+          <img src="./assets/img/port1.webp" alt="Tatuagem realista de animal" loading="lazy">
+          <figcaption class="galeria-legenda">Realismo - Pablo Lauviah</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="./assets/img/port3.webp" alt="Tatuagem blackwork" loading="lazy">
+          <figcaption class="galeria-legenda">Blackwork - Pablo Lauviah</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="./assets/img/port5.webp" alt="Tatuagem fineline" loading="lazy">
+          <figcaption class="galeria-legenda">Fineline - Pablo Lauviah</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="./assets/img/port6.webp" alt="Detalhe de tatuagem" loading="lazy">
+          <figcaption class="galeria-legenda">Detalhe - Pablo Lauviah</figcaption>
+        </figure>
+      </div>
+
+      <div id="galeria-piercings" class="galeria">
+        <figure class="galeria-item">
+          <img src="./assets/img/port2.webp" alt="Piercing facial" loading="lazy">
+          <figcaption class="galeria-legenda">Piercing facial - Erik Scott</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="./assets/img/port4.webp" alt="Piercing corporal" loading="lazy">
+          <figcaption class="galeria-legenda">Piercing corporal - Erik Scott</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="./assets/img/port1.webp" alt="Tatuagem realista de animal" loading="lazy">
+          <figcaption class="galeria-legenda">Detalhe artístico - Pablo Lauviah</figcaption>
+        </figure>
+        <figure class="galeria-item">
+          <img src="./assets/img/port3.webp" alt="Tatuagem blackwork" loading="lazy">
+          <figcaption class="galeria-legenda">Blackwork - Pablo Lauviah</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <!-- CUIDADOS: guia pós-procedimento -->
-  <section id="cuidados" class="secao">
-    <img class="arte arte--esquerda" src="assets/img/cuidados.webp" alt="" loading="lazy">
+  <!-- CUIDADOS POS-PROCEDIMENTO -->
+  <section id="cuidados" class="secao secao--cuidados">
     <div class="secao-grade secao-grade--direita">
       <div class="painel revelar">
         <span class="rotulo">04</span>
         <h2>Cuidados Pós-Procedimento</h2>
-        <p>Não deixamos você sozinho depois da sessão. Oferecemos acompanhamento completo da cicatrização.</p>
-        <ul class="lista">
-          <li><strong>Tatuagem:</strong> Higiene, hidratação, proteção solar e cuidados nos primeiros 30 dias</li>
-          <li><strong>Piercing:</strong> Limpeza com solução salina, cuidados com joias e sinais de infecção</li>
-          <li><strong>Acompanhamento:</strong> Disponível para dúvidas durante todo o processo</li>
-        </ul>
-        <a href="#contato" class="botao botao--outline">Falar com o profissional</a>
+        <p>Não estamos sozinhos na hora do procedimento. Acompanhamento completo durante toda a cicatrização.</p>
+
+        <div class="cuidados-tabs">
+          <button class="cuidado-tab-btn ativo" data-tab="tatuagem">Tatuagem</button>
+          <button class="cuidado-tab-btn" data-tab="piercing">Piercing</button>
+        </div>
+
+        <div class="cuidados-conteudo">
+          <div id="cuidados-tatuagem" class="cuidados-aba aberta">
+            <h4>Higiene correta nos primeiros dias</h4>
+            <ul>
+              <li>Lavar com água e sabão neutro 2-3 vezes ao dia</li>
+              <li>Secar com toalha limpa e papel toalha</li>
+              <li>Evitar tocar com as mãos sujas</li>
+            </ul>
+
+            <h4>Hidratação com produtos indicados</h4>
+            <ul>
+              <li>Usar creme específico para tatuagens novas</li>
+              <li>Evitar vaselina e pomadas antibióticas</li>
+              <li>Aplicar camada fina, apenas o necessário</li>
+            </ul>
+
+            <h4>Proteção solar por 30 dias</h4>
+            <ul>
+              <li>Mantê-la coberta na praia/piscina</li>
+              <li>Evitar exposição direta ao sol nas primeiras semanas</li>
+              <li>Usar protetor solar FPS 50+ após cicatrização</li>
+            </ul>
+
+            <h4>O que evitar durante a cicatrização</h4>
+            <ul>
+              <li>Coçar ou arrancar as crostas</li>
+              <li>Mergulhar na água (piscina, mar, banheira)</li>
+              <li>Usar álcool ou peróxido de hidrogênio</li>
+            </ul>
+          </div>
+
+          <div id="cuidados-piercing" class="cuidados-aba">
+            <h4>Limpeza com solução salina</h4>
+            <ul>
+              <li>Usar spray de solução salina estéril 2x ao dia</li>
+              <li>Não rotacionar a joia durante a cicatrização</li>
+              <li>Não usar álcool ou antissépticos agressivos</li>
+            </ul>
+
+            <h4>Cuidados ao tocar ou trocar joias</h4>
+            <ul>
+              <li>Lavar as mãos antes de tocar no piercing</li>
+              <li>Não remover a joia nas primeiras semanas</li>
+              <li>Trocar apenas com joias de grau cirúrgico</li>
+            </ul>
+
+            <h4>Tempo médio de cicatrização</h4>
+            <ul>
+              <li>Piercing facial: 6-12 semanas</li>
+              <li>Piercing corporal: 3-6 meses</li>
+              <li>Piercing genital: 4-10 semanas</li>
+            </ul>
+
+            <h4>Sinais de infecção</h4>
+            <ul>
+              <li>Inchaço intenso e dor</li>
+              <li>Secreção amarela ou verde</li>
+              <li>Febre ou calor local</li>
+              <li>Verificar com o profissional imediatamente</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- AGENDAMENTO: como funciona -->
   <section id="agendamento" class="secao secao--larga">
-    <img class="arte arte--fundo" src="assets/img/agendamento.webp" alt="" loading="lazy">
     <div class="painel painel--cabecalho revelar">
       <span class="rotulo">05</span>
       <h2>Como Agendar</h2>
+      <p class="apoio">O processo simples e transparente para sua arte.</p>
     </div>
+
     <div class="passos-grid">
       <div class="passo-item revelar">
         <span class="passo-numero">1</span>
         <h3>Contato</h3>
-        <p>Entre em contato pelo WhatsApp com seu prévio ou ideia</p>
+        <p>Entre em contato pelo WhatsApp com sua ideia ou dúvida</p>
       </div>
       <div class="passo-item revelar">
         <span class="passo-numero">2</span>
         <h3>Consulta</h3>
-        <p>Agende uma consulta presencial ou online para desenvolver o projeto</p>
+        <p>Conversamos sobre seu projeto e definimos detalhes</p>
       </div>
       <div class="passo-item revelar">
         <span class="passo-numero">3</span>
-        <h3>Definição</h3>
-        <p>Anotamos a ideia, fazemos o rabisco e definimos valor e data</p>
+        <h3>Confirmação</h3>
+        <p>Reserva com sinal de R$ 50 (abatido no valor total)</p>
       </div>
       <div class="passo-item revelar">
         <span class="passo-numero">4</span>
         <h3>Realização</h3>
-        <p>Compareça ao estúdio e aproveite o processo</p>
+        <p>Compareça ao estúdio e aproveite a experiência</p>
+      </div>
+    </div>
+
+    <div class="politica-reserva revelar">
+      <h4>Política de Reserva</h4>
+      <p>Em caso de cancelamento, o sinal não é reembolsável — garante a exclusividade do horário. Caso precise remarcar, avise com antecedência mínima de 48 horas.</p>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO -->
+  <section id="localizacao" class="secao secao--larga">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">Onde Estamos</span>
+      <h2>Localização</h2>
+    </div>
+
+    <div class="localizacao-conteudo">
+      <div class="localizacao-informacoes">
+        <div class="local-item revelar">
+          <span class="local-icon">📍</span>
+          <div>
+            <h4>Endereço</h4>
+            <p>Rua Coronel Silva Castro, 608<br>Heliópolis, São Paulo - SP</p>
+          </div>
+        </div>
+
+        <div class="local-item revelar">
+          <span class="local-icon">⏰</span>
+          <div>
+            <h4>Horário</h4>
+            <p>Segunda a Sábado — 10h às 20h<br>mediante agendamento prévio</p>
+          </div>
+        </div>
+
+        <div class="local-item revelar">
+          <span class="local-icon">📱</span>
+          <div>
+            <h4>Instagram</h4>
+            <p><a href="https://instagram.com/cora.caodeborboleta" target="_blank">@cora.caodeborboleta</a><br><a href="https://instagram.com/chokitotattoo" target="_blank">@chokitotattoo</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mapa-container">
+        <div class="mapa-placeholder" aria-label="Mapa do estúdio">
+          <p>Mapa integrado aqui</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTATO: formulário -->
+  <!-- CONTATO: formulário e contatos rápidos -->
   <section id="contato" class="secao secao--contato">
-    <img class="arte arte--fundo arte--suave" src="assets/img/contato.webp" alt="" loading="lazy">
     <div class="painel painel--form revelar">
       <span class="rotulo">06</span>
       <h2>Fale Conosco</h2>
       <p>Pronto para começar sua obra? Envie uma mensagem ou entre diretamente pelo WhatsApp.</p>
+
       <div class="contatos-rapidos">
         <a href="https://wa.me/5511940079264" class="contato contato--pablo" target="_blank" rel="noopener">
           <span class="contato-icone">
@@ -201,7 +382,9 @@
             <span class="contato-label">WhatsApp</span>
             <span class="contato-nome">Pablo Lauviah</span>
           </div>
+          <span class="contato-telefone">11 94007-9264</span>
         </a>
+
         <a href="https://wa.me/5511993073593" class="contato contato--erik" target="_blank" rel="noopener">
           <span class="contato-icone">
             <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
@@ -210,24 +393,27 @@
             <span class="contato-label">WhatsApp</span>
             <span class="contato-nome">Erik Scott</span>
           </div>
+          <span class="contato-telefone">11 99307-3593</span>
         </a>
       </div>
-      <form class="form" novalidate>
+
+      <div class="redes-sociais">
+        <a href="https://instagram.com/cora.caodeborboleta" class="botao botao--outline instagram-btn" target="_blank" rel="noopener">Instagram (Piercing)</a>
+        <a href="https://instagram.com/chokitotattoo" class="botao botao--outline instagram-btn" target="_blank" rel="noopener">Instagram (Tatuagens)</a>
+      </div>
+
+      <form class="form" novalidate style="margin-top: 32px;">
         <div class="campo">
           <label for="f-nome">Nome</label>
           <input id="f-nome" name="nome" autocomplete="name" required>
-        </div>
-        <div class="campo">
-          <label for="f-email">E-mail</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required>
         </div>
         <div class="campo">
           <label for="f-tel">WhatsApp</label>
           <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required>
         </div>
         <div class="campo campo--inteiro">
-          <label for="f-msg">Como podemos ajudar?</label>
-          <textarea id="f-msg" name="mensagem" rows="4"></textarea>
+          <label for="f-msg">Sua mensagem ou ideia</label>
+          <textarea id="f-msg" name="mensagem" rows="4" placeholder="Como podemos ajudar?"></textarea>
         </div>
         <input type="text" name="_honey" class="pote" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button type="submit" class="botao campo--inteiro">Enviar</button>
@@ -241,12 +427,38 @@
 <footer class="rodape">
   <div class="painel rodape-painel">
     <div class="rodape-cima">
-      <span class="marca-texto">Dois Lados da Agulha</span>
+      <a href="#inicio" class="marca-rodape">
+        <img src="./assets/img/logo-principal.webp" alt="Dois Lados da Agulha" class="logo-rodape" loading="lazy">
+      </a>
       <span>São Paulo • Heliópolis</span>
     </div>
+
     <div class="rodape-baixo">
-      <span>© <span data-ano></span> Dois Lados da Agulha</span>
-      <span>Feito com cuidado e arte</span>
+      <nav class="rodape-menu">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#cuidados">Cuidados</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="rodape-redes">
+        <a href="https://instagram.com/cora.caodeborboleta" target="_blank" rel="noopener">Instagram (Piercing)</a>
+        <a href="https://instagram.com/chokitotattoo" target="_blank" rel="noopener">Instagram (Tatuagens)</a>
+      </div>
+
+      <div class="rodape-contato">
+        <p>Erik (Piercing): 11 99307-3593</p>
+        <p>Pablo (Tatuagem): 11 94007-9264</p>
+        <p>Rua Coronel Silva Castro, 608</p>
+        <p>Heliópolis, São Paulo - SP</p>
+      </div>
+    </div>
+
+    <div class="rodape-final revelar">
+      <p>Dois Lados da Agulha — Arte e cuidado em cada detalhe.</p>
+      <p>© <span data-ano></span> Todos os direitos reservados.</p>
     </div>
   </div>
 </footer>

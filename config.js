@@ -18,12 +18,15 @@ const siteConfig = {
     }
   },
 
-  // E-mail para formulário
-  email: "agendar@doisladosdaagulha.com",
+  // Links das redes sociais
+  redesSociais: {
+    instagramPiercing: "https://instagram.com/cora.caodeborboleta",
+    instagramTatuagem: "https://instagram.com/chokitotattoo"
+  },
 
   // Configuração de frames (vídeo de abertura)
   frames: {
-    qtd: 120,
+    qtd: 150,
     alturaDesktop: 1920,
     alturaMobile: 960,
     extensao: "webp"
@@ -36,12 +39,6 @@ const siteConfig = {
     roxo: "#7B2CBF",
     vermelho: "#E63946",
     verde: "#2F9372"
-  },
-
-  // Links das redes sociais
-  redesSociais: {
-    instagram: "https://instagram.com/doisladosdaagulha",
-    tiktok: "https://tiktok.com/@doisladosdaagulha"
   }
 };
 
