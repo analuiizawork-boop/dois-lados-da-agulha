@@ -1,0 +1,10 @@
+{
+  "project": "dois-lados-da-agulha-quadro-chave",
+  "scenes": [
+    {
+      "type": "image",
+      "prompt": "A dark elegant studio setup with deep black background (#121212), tattoo machines and piercing tools arranged artistically on a surface, soft purple (#7B2CBF) and red (#E63946) light accents, cinematic lighting, shallow depth of field, professional studio photography, no text, no people in frame, artistic composition",
+      "aspect_ratio": "16:9"
+    }
+  ]
+}

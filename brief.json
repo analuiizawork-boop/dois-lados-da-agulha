@@ -1,0 +1,82 @@
+{
+  "nome": "Dois Lados da Agulha",
+  "slug": "dois-lados-da-agulha",
+  "dominio": "doisladosdaagulha.com",
+  "negocio": "Estúdio de tatuagem e piercing com dois profissionais especializados - Pablo Lauviah (tatuador) e Erik Scott (bodypiercing/modificador corporal)",
+  "publico": "Pessoas que valorizam qualidade, segurança e atendimento acolhedor. Clientes que veem tatuagem e piercing como expressão de si mesmos. Jovens e adultos, São Paulo e região.",
+  "localizacao": "Heliópolis, São Paulo - atendendo toda a cidade e arredores",
+  "identidade": {
+    "cores": {
+      "fundo": "#121212",
+      "texto": "#f2f2f2",
+      "roxo": "#7B2CBF",
+      "vermelho": "#E63946",
+      "verde": "#2F9372"
+    },
+    "fontes": {
+      "titulo": "Fraunces",
+      "texto": "Inter Tight"
+    },
+    "clima": ["sóbrio", "escuro", "artístico", "moderno", "ousado", "acolhedor", "profissional"],
+    "tema": "escuro"
+  },
+  "logo": {
+    "principal": "logo-principal.png",
+    "erik": "logo-erik-scott.png",
+    "pablo": "logo-pablo-lauviah.png"
+  },
+  "copy": {
+    "frase_abertura": "Duas artes, uma paixão.",
+    "subfrase": "Sua pele, sua história, feita com cuidado.",
+    "diferenciais": [
+      "Atendimento personalizado e próximo",
+      "Acompanhamento completo da cicatrização",
+      "Materiais de primeira linha",
+      "Ambiente esterilizado e seguro"
+    ],
+    "textos_prontos": {
+      "servicos_tatuagem": "Tatuagens com Pablo Lauviah - Realismo, Blackwork, Fineline, Old School, New School, Whipshading",
+      "servicos_piercing": "Piercing e Modificação Corporal com Erik Scott - Perfurações em todas as regiões, trocas de joias, modificações corporais e acompanhamento completo"
+    },
+    "depoimentos_reais": [],
+    "chamadas": [
+      "Duas artes, uma paixão.",
+      "Sua pele, sua história, feita com cuidado.",
+      "Mais do que um estúdio — um acompanhamento completo.",
+      "Arte permanente, confiança duradoura."
+    ]
+  },
+  "referencias": [
+    "https://customrosestudio.com",
+    "https://inkdistrict.com",
+    "https://tattoistx.com",
+    "https://kimmytrandesigns.com/showit-templates-artful-siren"
+  ],
+  "whatsapp": {
+    "geral": {
+      "numero": "5511999998888",
+      "mensagem": "Olá! Conheci o site Dois Lados da Agulha e gostaria de mais informações sobre agendamento e valores. Obrigado!"
+    },
+    "erik": {
+      "numero": "5511993073593",
+      "mensagem": "Olá! Quero saber mais sobre piercings e modificações."
+    },
+    "pablo": {
+      "numero": "5511940079264",
+      "mensagem": "Olá! Quero conversar sobre minha tatuagem."
+    }
+  },
+  "email_contato": "agendar@doisladosdaagulha.com",
+  "secoes": [
+    "inicio",
+    "sobre",
+    "servicos",
+    "portifolio",
+    "cuidados",
+    "agendamento",
+    "localizacao",
+    "contato",
+    "rodape"
+  ],
+  "conceito": "A fusão da arte da tatuagem com a precisão do piercing, em um ambiente escuro, elegante e acolhedor. O vídeo de abertura mostra uma jornada: do preto profundo emergem as cores vibrantes do roxo e vermelho, revelando as ferramentas de trabalho e por fim as mãos criando arte."
+}
